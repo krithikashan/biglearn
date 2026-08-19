@@ -1,0 +1,49 @@
+/* MOBILE VIEW-about */
+
+        @media (max-width: 768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .drop {
+                width: 100%;
+                max-width: 250px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                gap: 8px;
+            }
+
+            nav a {
+                font-size: 15px;
+            }
+
+            .header h1 {
+                font-size: 21px;
+            }
+
+            .logo1 {
+                width: 60px;
+            }
+
+            .logo {
+                width: 45px;
+            }
+
+            .king {
+                width: 92%;
+                margin: 30px auto;
+            }
+
+            .king h1 {
+                font-size: 23px;
+            }
+
+            .king p {
+                font-size: 15px;
+                line-height: 1.7;
+                padding: 0 10px;
+            }

@@ -1,0 +1,80 @@
+        /* ================= MOBILE-product ================= */
+
+        @media (max-width: 768px) {
+
+            .header h1 {
+                font-size: 20px;
+            }
+
+            .logo1 {
+                width: 60px;
+                height: 50px;
+            }
+
+            .logo {
+                width: 45px;
+                height: 45px;
+            }
+
+            .btn,
+            .searchbox,
+            .language-dropdown {
+                float: none;
+                margin: 10px auto;
+            }
+
+            .searchbox {
+                width: fit-content;
+            }
+
+            nav {
+                flex-direction: column;
+                padding: 10px;
+                gap: 10px;
+            }
+
+            .drop {
+                width: 90%;
+                max-width: 250px;
+                text-align: center;
+            }
+
+            .nav-links {
+                width: 100%;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 8px 20px;
+            }
+
+            .nav-links a {
+                font-size: 15px;
+                padding: 6px 8px;
+            }
+
+            .product-section {
+                margin: 25px auto;
+                padding: 0 15px;
+            }
+
+            .product-title {
+                font-size: 24px;
+            }
+
+            .product-intro {
+                font-size: 15px;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .product-image {
+                height: 160px;
+            }
+
+            .footer {
+                font-size: 13px;
+            }
+        }
